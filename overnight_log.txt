@@ -1,0 +1,116 @@
+level 4 stopped: Unrecognized function or variable 'gohome'.
+{gohome is not found in the current folder or on the MATLAB path, but exists in:
+    C:\Users\danie\Documents\MATLAB\CPSC FINAL\IFISS-main\ifiss3.7
+
+<a href = "matlab:internal.matlab.desktop.commandwindow.executeCommandForUser('cd ''C:\Users\danie\Documents\MATLAB\CPSC FINAL\IFISS-main\ifiss3.7''')">Change the MATLAB current folder</a> or <a href = "matlab:internal.matlab.desktop.commandwindow.executeCommandForUser('addpath ''C:\Users\danie\Documents\MATLAB\CPSC FINAL\IFISS-main\ifiss3.7''')">add its folder to the MATLAB path</a>.
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('cavity_system', 'C:\Users\danie\Documents\MATLAB\CPSC FINAL\cavity_system.m', 8)" style="font-weight:bold">cavity_system</a> (<a href="matlab: opentoline('C:\Users\danie\Documents\MATLAB\CPSC FINAL\cavity_system.m',8,0)">line 8</a>)
+gohome
+
+Error in <a href="matlab:matlab.internal.language.introspective.errorDocCallback('run_overnight', 'C:\Users\danie\Documents\MATLAB\CPSC FINAL\run_overnight.m', 54)" style="font-weight:bold">run_overnight</a> (<a href="matlab: opentoline('C:\Users\danie\Documents\MATLAB\CPSC FINAL\run_overnight.m',54,0)">line 54</a>)
+S = cavity_system(levelB);
+} 
+clc
+setpath
+gohome
+pwd
+
+ans =
+
+    'C:\Users\danie\Documents\MATLAB\CPSC FINAL\IFISS-main\ifiss3.7'
+
+cd ..
+cd ..
+
+
+run_overnight
+Call to EST_MINRES without error control ...
+Bingo!
+
+convergence in  46 iterations
+  1.8750e-01 seconds
+level 4  N=659  its=46  setup=0.08  solve=0.15  direct=0.01  rho=0.242  (assembly 9.2s)
+Call to EST_MINRES without error control ...
+Bingo!
+
+convergence in  50 iterations
+  1.4062e-01 seconds
+level 5  N=2467  its=50  setup=0.04  solve=0.06  direct=0.04  rho=0.259  (assembly 5.8s)
+Call to EST_MINRES without error control ...
+Bingo!
+
+convergence in  50 iterations
+  4.0625e-01 seconds
+level 6  N=9539  its=50  setup=0.01  solve=0.10  direct=0.32  rho=0.262  (assembly 5.8s)
+Call to EST_MINRES without error control ...
+Bingo!
+
+convergence in  48 iterations
+  6.8750e-01 seconds
+level 7  N=37507  its=48  setup=0.02  solve=0.22  direct=5.13  rho=0.263  (assembly 6.6s)
+Call to EST_MINRES without error control ...
+Bingo!
+
+convergence in  46 iterations
+  1.3594e+00 seconds
+level 8  N=148739  its=46  setup=0.13  solve=0.82  direct=68.44  rho=0.263  (assembly 11.6s)
+Call to EST_MINRES without error control ...
+Bingo!
+
+convergence in  44 iterations
+  4.4219e+00 seconds
+level 9  N=592387  its=44  setup=1.90  solve=3.48  direct=NaN  rho=0.263  (assembly 59.5s)
+Call to EST_MINRES without error control ...
+Bingo!
+
+convergence in  42 iterations
+  1.5766e+01 seconds
+level 10  N=2364419  its=42  setup=19.76  solve=13.39  direct=NaN  rho=0.263  (assembly 697.1s)
+Call to EST_MINRES without error control ...
+Bingo!
+
+convergence in  44 iterations
+  4.1406e+00 seconds
+V(1,1) damped Jacobi         rho=0.263  its=44  time=5.25
+Call to EST_MINRES without error control ...
+Bingo!
+
+convergence in  45 iterations
+  4.3281e+00 seconds
+V(1,1) Jacobi omega=1        rho=0.305  its=45  time=5.18
+Call to EST_MINRES without error control ...
+Bingo!
+
+convergence in  43 iterations
+  4.9531e+00 seconds
+V(1,1) sym. Gauss-Seidel     rho=0.235  its=43  time=6.57
+Call to EST_MINRES without error control ...
+Bingo!
+
+convergence in  36 iterations
+  5.0781e+00 seconds
+V(1,1) sym. ILU(0)           rho=0.053  its=36  time=6.95
+Call to EST_MINRES without error control ...
+Bingo!
+
+convergence in  39 iterations
+  5.0781e+00 seconds
+V(2,2) damped Jacobi         rho=0.100  its=39  time=5.83
+Call to EST_MINRES without error control ...
+Bingo!
+
+convergence in  43 iterations
+  5.1250e+00 seconds
+W(1,1) damped Jacobi         rho=0.263  its=43  time=5.82
+Call to EST_MINRES without error control ...
+Bingo!
+
+convergence in  38 iterations
+  6.7500e+00 seconds
+2 x V(1,1) damped Jacobi     rho=0.069  its=38  time=7.24
+Call to EST_MINRES without error control ...
+Bingo!
+
+convergence in  70 iterations
+  1.4062e-01 seconds
+flow picture: level 6, 70 MINRES iterations -> flow_cavity.pdf
